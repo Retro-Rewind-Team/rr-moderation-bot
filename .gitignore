@@ -1,0 +1,4 @@
+main/.env
+main/target/
+main/Cargo.lock
+.idea/
