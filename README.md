@@ -9,5 +9,5 @@ It implements a levelling system and will later implement more things that pre-e
 Building this project yourself requires rust and a psql database. You need an application on the discord developer portal.
 
 ### .env
-an [example.env](main/example.env) file is provided with the project to hint at which env variables you have to pass
+An [example.env](example.env) file is provided with the project to hint at which env variables you have to pass.
 
